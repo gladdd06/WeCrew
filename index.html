@@ -161,6 +161,152 @@ dialog.flagship-dialog{width:1000px;max-width:min(95vw,1000px)}
 
 /* Independent team wordmark */
 .brand .brand-wordmark{font-size:clamp(1.23rem,2vw,1.7rem);font-weight:700;letter-spacing:.065em;color:var(--gold);white-space:nowrap;line-height:1.1}.footer .brand .brand-wordmark{font-size:1.35rem}@media(max-width:760px){.brand .brand-wordmark{font-size:1.2rem}}
+/* Responsive layout — independent from the desktop composition */
+.mobile-nav-collaboration{display:none}
+@media(max-width:920px){
+ .header{position:sticky;top:0;z-index:40}
+ .header-inner{height:64px;gap:12px}
+ .header nav{top:64px;max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow:auto;padding-block:10px 16px;z-index:41}
+ .header nav a{min-height:48px;display:flex;align-items:center;padding:12px 0}
+ .header nav .mobile-nav-collaboration{display:flex;color:var(--gold)}
+ .menu-button{min-width:70px;min-height:44px;padding:8px 13px;border-radius:3px;font-weight:500}
+ .section,#main{scroll-margin-top:64px}
+ .flagship-card{grid-template-columns:minmax(0,1fr)}
+ .flagship-image{width:100%;min-width:0;min-height:0;aspect-ratio:16/9}
+ .flagship-image img{width:100%;height:100%;min-width:0;min-height:0}
+ .flagship-image-label{left:18px;right:18px;bottom:14px;line-height:1.35;overflow-wrap:anywhere}
+}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 36px)}
+ .header nav{left:-18px;right:-18px;padding-inline:18px}
+ .brand .brand-wordmark{font-size:1.22rem;letter-spacing:.06em}
+ .hero-content{grid-template-columns:minmax(0,1fr);padding:23px 0 19px;gap:13px}
+ .hero-copy{display:contents}
+ .hero .award{order:0;margin:0;line-height:1.42;font-size:.82rem}
+ .hero h1{order:1;font-size:clamp(1.9rem,9.6vw,2.85rem);line-height:1.06;letter-spacing:-.047em;min-width:0}
+ .hero-photo{order:2;width:100%;margin:0;min-width:0}
+ .hero-photo img{width:100%;height:auto;aspect-ratio:1.84;object-fit:cover;object-position:50% 73%}
+ .hero-photo figcaption{margin-top:5px;color:#c5c8c3;font-size:.75rem;line-height:1.35}
+ .hero p{order:3;margin:0;font-size:1rem;line-height:1.52;max-width:none;color:#d2d4d0}
+ .hero .actions{order:4;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:2px}
+ .hero .actions .button{min-width:0;padding:11px 8px;font-size:.88rem;text-align:center;min-height:46px}
+ .hero-foot{display:flex;flex-wrap:wrap;align-items:center;gap:3px 14px;padding:11px 0 14px;font-size:.65rem;line-height:1.6}
+ .hero-foot .middot{margin-inline:3px}
+ .section{padding:42px 0;scroll-margin-top:64px}
+ h2{font-size:clamp(1.85rem,7.5vw,2.45rem);line-height:1.1;letter-spacing:-.038em}
+ p{line-height:1.58}
+ .kicker{font-size:.76rem;margin-bottom:10px}
+ .section-head,.about-grid{gap:14px;margin-bottom:22px}
+ .about-grid{margin-bottom:0}
+ .about-copy .lead{font-size:1.04rem;line-height:1.58;margin-bottom:14px}
+ .honor{margin-top:23px;padding-top:20px}
+ .honor .honor-big{font-size:clamp(1.65rem,7vw,2.1rem);line-height:1.06;letter-spacing:-.035em}
+ .honor-note{font-size:.84rem}
+ .process{grid-template-columns:1fr}
+ .process article,.process article+article,.process article:nth-child(3){display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto auto;column-gap:13px;row-gap:5px;min-height:0;padding:15px 0;border-left:0}
+ .process article+article{border-top:1px solid #bdc3ba}
+ .process-symbol{grid-row:1/span 2;align-self:start;height:32px}
+ .process h3{margin:0;font-size:1.14rem;line-height:1.22}
+ .process p{font-size:.93rem;line-height:1.5}
+ .expertise-strip{margin-top:22px}
+ .tags{gap:6px}
+ .tags span{font-size:.85rem;padding:7px 10px;line-height:1.3;max-width:100%;overflow-wrap:anywhere}
+ /* Compact editorial list: all five portraits remain readable and equally sized. */
+ .team-grid{grid-template-columns:1fr;gap:0;border-top:1px solid var(--border)}
+ .person{display:grid;grid-template-columns:clamp(98px,29vw,128px) minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:4px 15px;align-items:start;text-align:left;padding:14px 0;border-bottom:1px solid var(--border)}
+ .person .portrait{grid-column:1;grid-row:1/span 3;width:100%;align-self:center}
+ .person-name{grid-column:2;grid-row:1;margin:1px 0 2px;font-size:1.08rem;line-height:1.2;overflow-wrap:anywhere}
+ .person-role{grid-column:2;grid-row:2;margin:0;min-height:0;font-size:.9rem;line-height:1.4;align-self:start}
+ .person-more{grid-column:2;grid-row:3;margin:4px 0 0;font-size:.89rem;line-height:1.35;align-self:end}
+ .project-toolbar{gap:8px;margin-bottom:15px}
+ .filters{width:100%;display:flex;gap:6px}
+ .filter{flex:1 1 auto;min-height:42px;padding:9px 10px;font-size:.84rem;white-space:nowrap}
+ .project-count{font-size:.82rem}
+ .project-grid{grid-template-columns:minmax(0,1fr);gap:15px}
+ .flagship-card{margin-bottom:0}
+ .flagship-copy{padding:20px;gap:10px;min-width:0}
+ .flagship-copy h3{font-size:2.25rem}
+ .flagship-tagline{font-size:1.07rem}
+ .flagship-image-label{font-size:.87rem;bottom:12px;left:15px;right:15px;max-width:calc(100% - 30px)}
+ .flagship-actions{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .flagship-actions .button{min-width:0;padding:10px 8px;text-align:center;font-size:.85rem}
+ .project-visual{width:100%;height:auto;aspect-ratio:16/9;min-height:170px;padding:16px 17px}
+ .project-visual strong{max-width:100%;font-size:clamp(1.3rem,5.8vw,1.85rem);line-height:1.13;overflow-wrap:anywhere}
+ .project-visual.festival.photo-visual strong{font-size:clamp(1.3rem,5.6vw,1.85rem)}
+ .project-visual small{font-size:.8rem}
+ .project-info{padding:15px 17px;gap:12px;min-width:0}
+ .project-info p{font-size:.96rem;line-height:1.52}
+ .publication-card{min-width:0;padding:18px;gap:17px;grid-template-columns:minmax(0,1fr)}
+ .publication-cover{width:min(100%,220px);justify-self:center}
+ .publication-content h3{font-size:clamp(1.35rem,6vw,1.85rem);line-height:1.13;letter-spacing:-.025em}
+ .publication-byline{margin-top:10px}
+ .publication-meta{font-size:.75rem;line-height:1.45;margin-bottom:10px}
+ .publication-summary{margin-top:11px}
+ .publication-quote{font-size:.97rem;margin:16px 0;padding-left:12px;line-height:1.52}
+ .publication-actions .button{width:100%;min-height:46px}
+ .publication-fragment{padding-top:13px}
+ .publication-fragment summary{width:100%;min-height:44px;display:list-item}
+ .publication-fragment img{margin-top:10px}
+ .collaboration{padding:40px 0}
+ .collaboration h2{font-size:clamp(1.8rem,7vw,2.35rem);line-height:1.12}
+ .collaboration .button{width:100%;min-height:46px;margin-top:20px;white-space:normal;text-align:center}
+ .footer-inner{gap:12px}
+ .footer .brand .brand-wordmark{font-size:1.05rem}
+ .footer a:last-child{min-height:36px;display:flex;align-items:center}
+}
+@media(max-width:600px){
+ /* Full-width, scrollable mobile details with a persistent close control. */
+ dialog,dialog.elbrus-dialog,dialog.festival-dialog,dialog.park-dialog,dialog.flagship-dialog{
+  width:100%;max-width:100%;height:100%;max-height:100%;height:100dvh;max-height:100dvh;margin:0;border-radius:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain
+ }
+ .dialog-inner{padding:10px 18px max(24px,env(safe-area-inset-bottom));min-height:100%}
+ .close-dialog{position:sticky;top:8px;right:auto;display:block;margin:0 0 8px auto;z-index:10;width:44px;height:44px;box-shadow:0 1px 10px #0001;background:var(--cream)}
+ #detail-content{min-width:0}
+ #detail-content>.kicker{margin:0 0 9px;max-width:100%;line-height:1.35}
+ .detail-grid{grid-template-columns:100px minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:5px 13px;padding:0;align-items:start}
+ .detail-grid>.portrait{grid-column:1;grid-row:1/span 3;align-self:start;width:100%}
+ .detail-grid>div:not(.portrait){display:contents}
+ .detail-grid .kicker{grid-column:2;grid-row:1;margin:0}
+ .detail-grid .detail-title{grid-column:2;grid-row:2;margin:0;font-size:clamp(1.45rem,5.8vw,1.9rem);line-height:1.13;overflow-wrap:anywhere}
+ .detail-grid .detail-subtitle{grid-column:2;grid-row:3;margin:0;font-size:.87rem;line-height:1.45}
+ .detail-grid>div>p:last-child{grid-column:1/-1;grid-row:4;padding-top:11px;line-height:1.58}
+ .detail-intro{margin-top:16px}
+ .detail-section{margin-top:20px;padding-top:15px}
+ .detail-title,.elbrus-dialog .detail-title,.festival-dialog .detail-title,.park-dialog .detail-title,.flagship-dialog .detail-title{font-size:clamp(1.8rem,7.5vw,2.4rem);line-height:1.12;padding-right:0;margin:5px 0 13px;overflow-wrap:anywhere}
+ .flagship-detail-subtitle{font-size:1.14rem;line-height:1.32}
+ .flagship-intro{margin:14px 0;font-size:1rem;line-height:1.58}
+ .flagship-detail-actions{margin:16px 0 20px;display:grid;grid-template-columns:minmax(0,1fr)}
+ .flagship-detail-actions .button{width:100%;white-space:normal;text-align:center}
+ .flagship-steps{grid-template-columns:minmax(0,1fr);gap:0}
+ .flagship-steps>div,.flagship-steps>div+div,.flagship-steps>div:nth-child(3){border-left:0;padding:12px 0;border-top:1px solid var(--border)}
+ .flagship-steps>div:first-child{border-top:0}
+ .flagship-steps strong{margin-bottom:4px}
+ .flagship-steps p{font-size:.95rem}
+ .flagship-demo-details summary,.park-map-details summary{width:100%;display:flex;justify-content:center;text-align:center;min-height:48px;padding-inline:12px}
+ .flagship-demo-details iframe,.park-map-details iframe{width:100%;max-width:100%;height:clamp(510px,76dvh,720px)}
+ .festival-session:last-child .festival-session-grid{grid-template-columns:1fr;gap:12px}
+ .festival-portrait img{max-width:210px;margin-inline:auto}
+ .festival-portrait figcaption{text-align:center}
+ .elbrus-facts{gap:5px;padding:13px 0;margin:18px 0}
+ .elbrus-facts strong{font-size:1.45rem}
+ .elbrus-facts span{font-size:.76rem;overflow-wrap:anywhere}
+ .elbrus-story .elbrus-conclusion{font-size:1rem;padding-left:12px}
+ .park-preview img{height:auto;aspect-ratio:16/9;min-height:0;max-height:none}
+}
+@media(max-width:350px){
+ .wrap{width:calc(100% - 28px)}
+ .header nav{left:-14px;right:-14px;padding-inline:14px}
+ .hero h1{font-size:clamp(1.7rem,9.5vw,2.1rem)}
+ .hero .actions .button{font-size:.82rem;padding-inline:6px}
+ .person{grid-template-columns:94px minmax(0,1fr);column-gap:11px}
+ .person-name{font-size:1rem}
+ .person-role{font-size:.84rem}
+ .flagship-copy,.publication-card{padding:15px}
+ .flagship-actions{grid-template-columns:1fr}
+ .detail-grid{grid-template-columns:85px minmax(0,1fr)}
+ .dialog-inner{padding-inline:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 
 </head>
@@ -171,7 +317,7 @@ dialog.flagship-dialog{width:1000px;max-width:min(95vw,1000px)}
 <a class="brand" href="#main" aria-label="Мы команда — главная"><span class="brand-wordmark">МЫ КОМАНДА</span></a>
 <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
 <nav id="nav" aria-label="Основное меню">
-<a href="#about">О команде</a><a href="#expertise">Экспертиза</a><a href="#team">Люди</a><a href="#projects">Проекты</a><a href="#publications">Публикации</a>
+<a href="#about">О команде</a><a href="#expertise">Экспертиза</a><a href="#team">Люди</a><a href="#projects">Проекты</a><a href="#publications">Публикации</a><a class="mobile-nav-collaboration" href="#collaboration">Сотрудничество</a>
 </nav>
 <a class="header-cta" href="#collaboration">Сотрудничество</a>
 </div>
@@ -271,11 +417,11 @@ function showPerson(p){
 if(!teamGrid.childElementCount)teamGrid.innerHTML=people.map(p=>'<button type="button" class="person" data-person="'+p.id+'" aria-label="Подробнее: '+escapeHtml(p.name)+'">'+portrait(p)+'<span class="person-name">'+escapeHtml(p.name)+'</span><span class="person-role">'+escapeHtml(p.role)+'</span><span class="person-more">Профиль</span></button>').join('');
 teamGrid.addEventListener('click',e=>{const btn=e.target.closest('[data-person]');if(btn)showPerson(people.find(p=>p.id===btn.dataset.person))});
 function renderFlagship(p){
- return '<article class="flagship-card"><div class="flagship-image"><img src="'+escapeHtml(p.photo)+'" alt="Наша команда на награждении победителей Лиги чемпионов конкурса «Лидеры России»" loading="lazy"><div class="flagship-image-label">От собственного опыта — к развитию других</div></div><div class="flagship-copy"><p class="kicker">Флагманский проект</p><h3>Экипаж</h3><p class="flagship-tagline">ИИ-тренажёр командной сыгранности</p><p class="flagship-description">Сыгранность команды — это навык. Его можно развить.</p><p class="flagship-stage">Рабочий прототип · апробация</p><div class="flagship-actions"><a class="button primary" href="'+escapeHtml(p.url)+'" target="_blank" rel="noopener noreferrer">Сайт проекта</a><button class="button outline" type="button" data-project="'+p.id+'" aria-label="Открыть проект: Экипаж">О проекте и демо</button></div></div></article>';
+ return '<article class="flagship-card"><div class="flagship-image"><img src="'+escapeHtml(p.photo)+'" alt="Наша команда на награждении победителей Лиги чемпионов конкурса «Лидеры России»" loading="eager"><div class="flagship-image-label">От собственного опыта — к развитию других</div></div><div class="flagship-copy"><p class="kicker">Флагманский проект</p><h3>Экипаж</h3><p class="flagship-tagline">ИИ-тренажёр командной сыгранности</p><p class="flagship-description">Сыгранность команды — это навык. Его можно развить.</p><p class="flagship-stage">Рабочий прототип · апробация</p><div class="flagship-actions"><a class="button primary" href="'+escapeHtml(p.url)+'" target="_blank" rel="noopener noreferrer">Сайт проекта</a><button class="button outline" type="button" data-project="'+p.id+'" aria-label="Открыть проект: Экипаж">О проекте и демо</button></div></div></article>';
 }
 function renderProjects(filter='all'){
  const list=projects.filter(p=>filter==='all'||p.category===filter);
- projectGrid.innerHTML=list.map(p=>p.flagship?renderFlagship(p):'<button type="button" class="project" data-project="'+p.id+'" aria-label="Открыть проект: '+escapeHtml(p.name)+'"><div class="project-visual '+p.theme+(p.photos?' photo-visual':'')+'">'+(p.photos?'<img src="'+escapeHtml(p.photos[0].src)+'" alt="" loading="lazy">':'')+'<small>'+escapeHtml(p.direction)+'</small><strong>'+escapeHtml(p.name)+'</strong></div><div class="project-info"><p>'+escapeHtml(p.summary)+'</p><div class="project-bottom"><span>'+ (p.category==='learning'?'Проект программы':'Инициатива команды')+'</span><strong>О проекте</strong></div></div></button>').join('');
+ projectGrid.innerHTML=list.map(p=>p.flagship?renderFlagship(p):'<button type="button" class="project" data-project="'+p.id+'" aria-label="Открыть проект: '+escapeHtml(p.name)+'"><div class="project-visual '+p.theme+(p.photos?' photo-visual':'')+'">'+(p.photos?'<img src="'+escapeHtml(p.photos[0].src)+'" alt="" loading="eager">':'')+'<small>'+escapeHtml(p.direction)+'</small><strong>'+escapeHtml(p.name)+'</strong></div><div class="project-info"><p>'+escapeHtml(p.summary)+'</p><div class="project-bottom"><span>'+ (p.category==='learning'?'Проект программы':'Инициатива команды')+'</span><strong>О проекте</strong></div></div></button>').join('');
  const count=list.length;document.getElementById('project-count').textContent=count+' '+(count===1?'проект':count>1&&count<5?'проекта':'проектов');
  document.getElementById('empty-projects').hidden=count!==0;projectGrid.hidden=count===0;
  document.querySelectorAll('.filter').forEach(b=>{const on=b.dataset.filter===filter;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)});
